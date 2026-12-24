@@ -102,6 +102,11 @@ the favicons (centred, pixel-fitted). New: outlined lockups, Inner Flare
 favicons, iOS dark-slot and Android foreground layers, Play icons, and the
 social/store images. Consumers re-sync the files they carry.
 
+v2.4 makes the mark larger on every app icon tile: 76% scale, was 60%. That
+covers the app icons, iOS dark layer, Android layers, Play icons, per-app
+avatars, and the touch and web-app icons. The marks, lockups, moment and
+favicons are unchanged. Android generators must not add their own inset.
+
 ## Status
 
 Production files as of v2.3. Still open for a designer: overshoot on the

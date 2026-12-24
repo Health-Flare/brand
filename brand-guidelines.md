@@ -1,10 +1,10 @@
-# Health Flare brand assets — v2.0 (November 2026)
+# Health Flare brand assets — v2.3 (December 2026)
 
 The full guidelines live on the Health Flare Brand Guidelines canvas; this is the short version for contributors. v2.0 replaces v1.0 (the open-ring mark) entirely.
 
 ## The system
 - **The mark**: a sun meeting still water. Three parts: the sun, the horizon (the cut) and the reflection (the lower slice, split once). Always one colour.
-- **The brand moment**: an open sun with a spark lifting free, on a horizon with tapering reflections. It's a graphic for large surfaces, never a logo.
+- **The brand moment**: an open arc with the product's shape rising inside it, on a horizon with tapering reflections. It's a graphic for large surfaces, never a logo.
 
 The mark carries the name and the moment carries the feeling.
 
@@ -23,7 +23,8 @@ The mark carries the name and the moment carries the feeling.
 - Horizontal (default): compact mark at 1.3× wordmark cap height, gap = 25% of mark width.
 - Stacked: full mark above, centred.
 - Products: "Inner Flare" + "by Health Flare".
-- Wordmark is Fraunces 500. Outlined lockup files are still to be produced; don't typeset it live in final artwork.
+- Wordmark is Fraunces 500. Use the outlined files in `assets/lockups/` (horizontal and stacked, per product, in four colourways); don't typeset it live in final artwork.
+- Lockup colourways: `sunrise`/`rose` (mark in the product colour, name in Ink, on Dawn or Sand), `ink` (all Ink), `white` (on Sunrise, Rose or a photo), `dusk` (Amber mark, Dawn name, on Ink).
 
 ## Colour
 | Name | Hex | Role | Notes |
@@ -45,8 +46,10 @@ Fraunces (wordmark, display, headings) · DM Sans (interface, body, labels, numb
 
 ## Product family
 Every app shares the horizon and reflection; only the shape above the line changes, and each app takes its own warm colour.
-- Health Flare: the sun · Sunrise
-- Inner Flare: a flame with its tip leaning right (so it never reads as a water drop) · Rose. In the brand moment the flame has two tongues and rises through the opening.
+- Health Flare: the sun · Sunrise. In the brand moment the sun rises inside the open arc, sitting on the horizon.
+- Inner Flare: a flame with its tip leaning right and the right flank pinched in under it (so it never reads as a water drop) · Rose. In the brand moment the flame has two tongues and rises through the opening.
+
+The organisation and the flagship app share the name and the sun. Tell them apart by ground, not by mark: the organisation uses the mark on Dawn (or Ink), the app uses its app icon tile (white on Sunrise).
 
 ## Large displays: schemes
 One ground plus one mark colour per composition.
@@ -122,6 +125,12 @@ contrast minimums:
 Assignment is deterministic (e.g. keyed off a profile id, cycling through
 the list) — not user-chosen, not meaningful, just a stable visual tag.
 
+## Social, store and share images
+All in `assets/social/`, rendered from SVG sources beside them. Sizes and where each goes are listed in the repo `README.md`.
+- Avatars: the mark at half the width, centred, so a circular crop never touches it.
+- Profile headers: the moment in wide format, right of centre, horizon edge to edge. No text; the profile shows the name.
+- Share cards and repository previews: lockup, one line of copy, and the horizon with its reflections as a base. Copy comes from the live site ("Your private health companion", "Your cycle, entirely yours").
+
 ## Don't
 - stretch, rotate, or add effects
 - add a colour to the horizon
@@ -134,4 +143,4 @@ the list) — not user-chosen, not meaningful, just a stable visual tag.
 - use the moment as an icon
 
 ## Status
-These are construction-accurate drawings. Before a public 1.0, a designer should do a final optical pass (overshoot, the flame's curve, cut weights at each size) and produce outlined wordmark lockups.
+v2.3 is the production pass: every asset is generated from one construction (`tools/`), as plain paths with no clipPaths or strokes; outlined lockups exist; the flame's curve is smoothed; favicons are pixel-fitted. Still open for a designer: overshoot on the sun's top, and checking cut weights at each optical size by eye on real devices.

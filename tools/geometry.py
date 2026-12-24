@@ -215,6 +215,9 @@ def moment(product: str, spark: str = "v2.3", horizon: bool = True) -> pathops.P
     on = 35.27 / half * 180.0
     arcs = union(_arc_segment(cx, cy, r, w, 180.0, 180.0 - on),
                  _arc_segment(cx, cy, r, w, 0.0, on))
+    # The arc ends inside the horizon; without this its round caps poke out
+    # half a unit below the line.
+    arcs = intersect(arcs, rect(-10, -10, 120, cy + 10))
     line = rrect(8, 59, 84, 6, 3) if horizon else pathops.Path()
     refl = union(rrect(24, 73, 52, 5, 2.5), rrect(36, 83, 28, 5, 2.5))
     if product == "healthflare":

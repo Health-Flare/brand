@@ -431,6 +431,11 @@ def build_social(o: Out):
                   card(1280, 640, product, scheme, tag))
         o.png(f"{d}/github/{repo}-social-preview-1280x640.png", s, 1280, 640, opaque=True)
 
+    # README banner for the app repo: the moment, centred.
+    s = o.svg(f"{d}/github/app-readme-banner-1200x400.svg",
+              header("healthflare", "dawn", 1200, 400))
+    o.png(f"{d}/github/app-readme-banner-1200x400.png", s, 1200, 400, opaque=True)
+
     # Google Play feature graphic (1024x500): lockup only, white on the
     # product colour. Play overlays a play button on video listings, so keep
     # it centred and calm.

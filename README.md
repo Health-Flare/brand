@@ -49,6 +49,7 @@ app, whose avatar is its app icon.
 | Mastodon / X header | `social/headers/org-header-dawn-mastodon-x-1500x500.png` | |
 | Dark-themed profiles | the `-dusk` avatar and header | Same layout, Amber on Ink |
 | GitHub repo social preview | `social/github/<repo>-social-preview-1280x640.png` | Repo Settings > Social preview (`dotgithub` = `.github`) |
+| App repo README banner | `social/github/app-readme-banner-1200x400.png` | `app`: `assets/images/health-flare-banner.png` |
 | Website `og:image` (Health Flare pages) | `social/og/healthflare-og-1200x630.png` | Replaces `banner.png` (1408x467, wrong ratio for share cards) |
 | Website `og:image` (Inner Flare pages) | `social/og/innerflare-og-1200x630.png` | Replaces the square app icon |
 | Website favicons | `favicon/favicon.svg`, `favicon.ico`, `favicon-16/32.png`, `apple-touch-icon-180.png`, `icon-192/512.png`, `icon-maskable-512.png` | Inner Flare pages: the `innerflare-` set |

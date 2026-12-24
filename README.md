@@ -49,15 +49,15 @@ app, whose avatar is its app icon.
 | Mastodon / X header | `social/headers/org-header-dawn-mastodon-x-1500x500.png` | |
 | Dark-themed profiles | the `-dusk` avatar and header | Same layout, Amber on Ink |
 | GitHub repo social preview | `social/github/<repo>-social-preview-1280x640.png` | Repo Settings > Social preview (`dotgithub` = `.github`) |
-| Website `og:image` (Health Flare pages) | `social/og/healthflare-og-1200x630.png` | Replaces v1 `banner.png` |
+| Website `og:image` (Health Flare pages) | `social/og/healthflare-og-1200x630.png` | Replaces `banner.png` (1408x467, wrong ratio for share cards) |
 | Website `og:image` (Inner Flare pages) | `social/og/innerflare-og-1200x630.png` | Replaces the square app icon |
 | Website favicons | `favicon/favicon.svg`, `favicon.ico`, `favicon-16/32.png`, `apple-touch-icon-180.png`, `icon-192/512.png`, `icon-maskable-512.png` | Inner Flare pages: the `innerflare-` set |
 | Website nav / footer | `lockups/*-horizontal-*.svg` or `marks/*-compact-*.svg` | Compact mark at 24–63px |
 | iOS app icon | `app-icons/<product>-app-icon.png` | `image_path` |
 | iOS dark icon slot | `app-icons/<product>-ios-dark-transparent.png` | `image_path_ios_dark_transparent`; not the flattened `-app-icon-dark.png` |
 | Android adaptive icon | `app-icons/<product>-android-foreground.png` + `-android-monochrome.png`, background `#E0694E` / `#D2546E` | Same transform on both layers |
-| Google Play icon | `app-icons/<product>-play-store-512.png` | Play listing; Inner Flare also ships it as `fastlane/metadata/android/en-US/images/icon.png` (F-Droid/Izzy) |
-| Google Play feature graphic | `social/play/<product>-feature-graphic-1024x500.png` | Play listing; F-Droid/Izzy read `fastlane/metadata/android/en-US/images/featureGraphic.png` (not there today) |
+| Google Play icon | `app-icons/<product>-play-store-512.png` | Play listing; also `fastlane/metadata/android/en-US/images/icon.png` for F-Droid/IzzyOnDroid |
+| Google Play feature graphic | `social/play/<product>-feature-graphic-1024x500.png` | Play listing; also `fastlane/metadata/android/en-US/images/featureGraphic.png` for F-Droid/IzzyOnDroid |
 | App Store icon | `app-icons/<product>-app-icon.png` | 1024, no alpha |
 
 ## How a consumer repo should use this

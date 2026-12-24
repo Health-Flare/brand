@@ -1,4 +1,4 @@
-# Health Flare brand assets — v2.3 (December 2026)
+# Health Flare brand assets — v2.4 (December 2026)
 
 The full guidelines live on the Health Flare Brand Guidelines canvas; this is the short version for contributors. v2.0 replaces v1.0 (the open-ring mark) entirely.
 
@@ -62,7 +62,7 @@ One ground plus one mark colour per composition.
 In wide formats the moment's horizon may run to the edges.
 
 ## App icons
-1024px masters in `app-icons/`. Compact mark at 60% of the width, centred. iOS: no transparency, no pre-rounded corners. Android adaptive: keep the mark inside the 66dp safe zone; use `*-android-monochrome` for themed icons. Below 40px use the micro mark.
+1024px masters in `app-icons/`. Compact mark at 76% scale, centred (the sun is about 58% of the width, the flame about 64% of the height). iOS: no transparency, no pre-rounded corners. Android adaptive: keep the mark inside the 66dp safe zone. The layer files already include that padding, so set any generator inset to 0; use `*-android-monochrome` for themed icons. Below 40px use the micro mark.
 
 ## Functional / status colours (v2.1, addendum)
 

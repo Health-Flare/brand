@@ -179,7 +179,15 @@ def build_moments(o: Out):
 
 
 # ---------------------------------------------------------------- app icons
-def icon_mark(product, size="compact", scale=0.6):
+# Mark scale on a finished icon tile. Android shows the middle 72dp of a 108dp
+# layer and a maskable icon keeps the middle 80%, so those layers are scaled to
+# look the same size as the tile once a launcher has cropped them.
+ICON_SCALE = 0.76
+ANDROID_SCALE = ICON_SCALE * 72 / 108
+MASKABLE_SCALE = ICON_SCALE * 0.8
+
+
+def icon_mark(product, size="compact", scale=ICON_SCALE):
     off = (100 - 100 * scale) / 2
     return place(g.mark(product, size), scale, off, off)
 
@@ -204,7 +212,7 @@ def build_app_icons(o: Out):
         # safe zone. Foreground and monochrome share one transform so they
         # never drift. Background is the flat primary colour (set as a hex in
         # flutter_launcher_icons, no file needed).
-        a = icon_mark(product, scale=0.44)
+        a = icon_mark(product, scale=ANDROID_SCALE)
         fg = o.svg(f"{d}/{product}-android-foreground.svg",
                    svg_doc(100, 100, [(WHITE, a)], px=(1024, 1024)))
         o.png(f"{d}/{product}-android-foreground.png", fg, 1024)
@@ -245,7 +253,7 @@ def build_favicons(o: Out):
         # Maskable: Android may crop to a circle of 80% diameter; keep the
         # mark well inside it.
         mask = o.svg(f"{d}/{pre}icon-maskable.svg",
-                     svg_doc(100, 100, [(WHITE, icon_mark(product, scale=0.5))],
+                     svg_doc(100, 100, [(WHITE, icon_mark(product, scale=MASKABLE_SCALE))],
                              bg=meta["primary"]))
         o.png(f"{d}/{pre}icon-maskable-512.png", mask, 512, opaque=True)
         tile.unlink(); o.written.remove(tile)
